@@ -1,0 +1,30 @@
+.app-shell {
+  min-height: 100vh;
+  background: #f6f7f9;
+  color: #202124;
+}
+
+.app-main {
+  width: min(960px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+.app-shell--full-bleed .app-main {
+  width: 100%;
+  padding: 0;
+}
+
+.app-shell--full-bleed { min-height: 100dvh; }
+
+@media (max-width: 720px) {
+  .app-main {
+    width: min(100% - 28px, 960px);
+    padding: 40px 0;
+  }
+
+  .app-shell--full-bleed .app-main {
+    width: 100%;
+    padding: 0;
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "asset": {
+    "generator": "KayKit Forest Nature Pack 1.0 / winterize-forest.py",
+    "version": "2.0",
+    "copyright": "Kay Lousberg (CC0 1.0)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Rock_1_D_Color1"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Winter palette",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.86
+      }
+    },
+    {
+      "name": "Snow cap",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7605245046752924,
+          0.8796223968878317,
+          0.9559733532492861,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Rock_1_D_Color1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 2,
+            "COLOR_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6
+          },
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 134,
+      "max": [
+        0.5402669906616211,
+        1.129973292350769,
+        0.5318676829338074
+      ],
+      "min": [
+        -0.38679447770118713,
+        0,
+        -0.6247491836547852
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 134,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 134,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 252,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 134,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 126,
+      "type": "VEC3",
+      "min": [
+        -0.38679447770118713,
+        0.5290164947509766,
+        -0.6247491836547852
+      ],
+      "max": [
+        0.5402669906616211,
+        1.1729122400283813,
+        0.5318676829338074
+      ]
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 126,
+      "type": "VEC3"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 1608,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1072,
+      "byteOffset": 1608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1608,
+      "byteOffset": 2680,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 504,
+      "byteOffset": 4288,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4792,
+      "byteLength": 1608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6400,
+      "byteLength": 1512,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7912,
+      "byteLength": 1512,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Rock_1_D.bin",
+      "byteLength": 9424
+    }
+  ]
+}

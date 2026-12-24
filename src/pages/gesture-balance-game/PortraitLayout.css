@@ -1,0 +1,145 @@
+.balance-camera .balance-emoji-toggle {
+  display: none;
+}
+
+@media (orientation: landscape) and (max-height: 580px) {
+  .balance-page { min-height: 0; }
+  .balance-overlay { padding: 76px 170px 18px 16px; grid-template-rows: minmax(0, 1fr); }
+  .balance-card { max-height: 100%; overflow-y: auto; padding: 12px; }
+  .balance-card h1 { font-size: 26px; margin-block: 3px; letter-spacing: 0; }
+  .balance-characters { margin-block: 8px; }
+  .balance-character-portrait { width: 36px; }
+  .balance-instructions { padding: 6px 10px; font-size: 11px; }
+  .balance-instructions p { margin-block: 2px; }
+  .balance-camera { width: 140px; padding: 6px; gap: 4px; top: max(8px, var(--safe-top)); right: max(8px, var(--safe-right)); }
+  .balance-camera-status { min-height: 0; }
+  .balance-hud { max-width: calc(100% - 230px); gap: 4px; }
+  .balance-hud > div { min-width: 0; padding: 5px; }
+  .balance-hud strong { font-size: 17px; }
+  .balance-hud .balance-danger { width: 116px; }
+}
+
+@media (max-width: 750px) and (orientation: portrait) {
+  .balance-page {
+    --portrait-preview-width: clamp(118px, 30vw, 128px);
+    --portrait-top: max(12px, var(--safe-top));
+    --portrait-right: max(8px, var(--safe-right));
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+  }
+
+  .balance-page .balance-camera {
+    position: fixed;
+    top: var(--portrait-top);
+    right: var(--portrait-right);
+    width: var(--portrait-preview-width);
+    grid-template-columns: minmax(0, 1fr) 44px;
+    gap: 4px;
+  }
+
+  .balance-camera > :not(button):not(video) {
+    grid-column: 1 / -1;
+  }
+
+  .balance-camera .balance-camera-status {
+    min-height: 0;
+    font-size: 10px;
+  }
+
+  .balance-camera .balance-emoji-toggle {
+    display: block;
+    grid-column: 2;
+    grid-row: 4;
+    min-height: 44px;
+    font-size: 18px;
+    padding: 0;
+  }
+
+  .balance-camera > button:not(.balance-emoji-toggle) {
+    grid-column: 1;
+    grid-row: 4;
+    min-height: 44px;
+    padding: 4px;
+    white-space: nowrap;
+  }
+
+  .balance-camera .balance-emoji-picker {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    width: min(252px, calc(100vw - 16px));
+    padding: 8px;
+    border: 1px solid #ffffff40;
+    border-radius: 12px;
+    background: #16364c;
+  }
+
+  .balance-camera .balance-emoji-picker[data-open='true'] {
+    display: grid;
+  }
+
+  .balance-page .balance-emoji-picker button {
+    font-size: 20px;
+  }
+
+  .balance-page .balance-hud {
+    top: calc(var(--portrait-top) + 56px);
+    left: max(8px, env(safe-area-inset-left));
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: calc(100% - var(--portrait-preview-width) - var(--portrait-right) - max(8px, env(safe-area-inset-left)) - 8px);
+    max-width: none;
+  }
+
+  .balance-page .balance-hud > div {
+    min-width: 0;
+    padding: 6px;
+  }
+
+  .balance-hud .balance-danger {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+
+  .balance-page .balance-overlay {
+    align-items: center;
+    overflow-y: auto;
+    padding: calc(var(--portrait-top) + var(--portrait-preview-width) * .75 + 102px) 12px max(12px, env(safe-area-inset-bottom));
+  }
+
+  .balance-page .balance-card {
+    padding: 12px;
+    margin-block: auto;
+    min-height: 0;
+    max-height: 100%;
+    overflow-y: auto;
+  }
+
+  .balance-page .balance-characters {
+    margin: 12px 0;
+  }
+
+  .balance-page .balance-character-portrait {
+    width: min(100%, 60px);
+  }
+
+  .balance-page .balance-instructions p {
+    margin-block: 4px;
+  }
+}
+
+@media (max-width: 370px) and (orientation: portrait) {
+  .balance-page .balance-card h1 {
+    margin-block: 4px;
+  }
+
+  .balance-page .balance-characters {
+    margin-block: 8px;
+  }
+
+  .balance-page .balance-character-portrait {
+    width: min(100%, 44px);
+  }
+}

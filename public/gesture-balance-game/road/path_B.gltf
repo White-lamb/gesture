@@ -1,0 +1,127 @@
+{
+  "asset": {
+    "generator": "KayKit Halloween Bits 1.0 / winterize-road.py",
+    "version": "2.0",
+    "copyright": "Kay Lousberg (CC0 1.0)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "path_B"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Frosted slate",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.94
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cube.698",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 2,
+            "COLOR_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 386,
+      "max": [
+        0.9530386328697205,
+        0.10000000149011612,
+        0.9257462620735168
+      ],
+      "min": [
+        -0.9330316185951233,
+        0,
+        -0.9299213886260986
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 386,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 386,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 1110,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "type": "VEC3",
+      "count": 386
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 4632,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 3088,
+      "byteOffset": 4632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 4632,
+      "byteOffset": 7720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2220,
+      "byteOffset": 12352,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14572,
+      "byteLength": 4632,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "path_B.bin",
+      "byteLength": 19204
+    }
+  ]
+}

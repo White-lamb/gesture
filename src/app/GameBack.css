@@ -1,0 +1,17 @@
+.game-back {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: #ffdc54;
+  box-shadow: 0 3px 0 #bd6031, 0 5px 9px #3d203c42;
+  color: #342753;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+.game-back:hover { background: #ffed97; }
+.game-back:active { transform: translateY(2px); }
+.game-back:focus-visible { outline-color: #342753; }

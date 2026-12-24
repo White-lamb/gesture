@@ -1,0 +1,76 @@
+.gesture-game-page {
+  width: 100%;
+  min-height: 100svh;
+  display: grid;
+  align-items: stretch;
+  background: #f8ead5;
+  color: #493b4a;
+  overflow: hidden;
+}
+
+.gesture-game-page__stage {
+  --preview-width: clamp(104px, 20vw, 360px);
+  --preview-height: calc(var(--preview-width) * 0.5625);
+  --preview-top: calc(var(--camera-controls-bottom, 74px) + 8px);
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  isolation: isolate;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 239, 0.42), rgba(255, 240, 220, 0.76)),
+    var(--playground-bg) center / cover,
+    #f8ead5;
+}
+
+.gesture-game-page__stage > .game-back {
+  position: absolute;
+  z-index: 9;
+  top: max(16px, var(--safe-top));
+  left: max(12px, var(--safe-left));
+}
+
+@media (min-width: 761px) {
+  .gesture-game-page__stage > :is(.gesture-debug-panel, .gesture-training-panel) {
+    top: calc(max(16px, var(--safe-top)) + 58px);
+    left: max(12px, var(--safe-left));
+  }
+  .gesture-game-page__stage > .gesture-debug-panel { width: min(360px, 50% - 240px); }
+}
+
+@media (orientation: landscape) and (max-height: 540px), (min-width: 761px) and (max-width: 920px) {
+  .gesture-game-page__stage > .gesture-debug-panel { display: none; }
+}
+
+@media (max-width: 760px) and (orientation: portrait) {
+  .gesture-game-page,
+  .gesture-game-page__stage {
+    min-height: 100dvh;
+  }
+
+  .gesture-game-page__stage {
+    --preview-width: clamp(104px, 34vw, 176px);
+    --preview-height: calc(var(--preview-width) * 0.75);
+    grid-template-rows: minmax(460px, 1fr) auto;
+  }
+
+  .gesture-game-page__stage:has(> .gesture-debug-panel) {
+    grid-template-rows: minmax(460px, 1fr) auto auto;
+  }
+
+  .gesture-game-page__stage > .game-stage {
+    grid-row: 1;
+  }
+
+  .gesture-game-page__stage > .gesture-debug-panel {
+    position: relative;
+    inset: auto;
+    grid-row: 2;
+    margin: 0 12px 8px;
+  }
+
+  .gesture-game-page__stage > .phase-status {
+    min-height: 0;
+    padding: 8px 12px max(8px, env(safe-area-inset-bottom));
+  }
+}

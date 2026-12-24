@@ -1,0 +1,115 @@
+.gesture-debug-panel {
+  position: absolute;
+  z-index: 3;
+  left: 20px;
+  top: 20px;
+  width: min(360px, calc(100vw - 36px));
+  border: 3px solid #fffdf8;
+  border-radius: 17px;
+  padding: 12px;
+  background: #fffaf0;
+  color: #5f4c5d;
+  box-shadow: 0 5px 0 rgba(143, 106, 93, 0.22), 0 14px 30px rgba(114, 76, 70, 0.12);
+}
+
+.gesture-debug-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.gesture-debug-panel__header b {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.gesture-debug-panel__hold {
+  margin-top: 10px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #856f79;
+}
+
+.gesture-debug-panel__hold {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 5px 8px;
+}
+
+.gesture-debug-panel__hold small {
+  color: #b19ca1;
+  font-size: 10px;
+}
+
+.gesture-debug-panel__track {
+  grid-column: 1 / -1;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  margin-top: 5px;
+  background: #eadcc7;
+}
+
+.gesture-debug-panel__track i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: #69cfaa;
+  transform-origin: left center;
+  transition: transform 80ms linear;
+}
+
+.gesture-debug-panel__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.gesture-debug-panel__gesture {
+  display: grid;
+  place-items: center;
+  min-height: 50px;
+  border: 2px solid #eadcc7;
+  border-radius: 12px;
+  background: #fffdf8;
+  opacity: 0.62;
+}
+
+.gesture-debug-panel__gesture--matched {
+  border-color: #69cfaa;
+  background: #d8f2d7;
+  opacity: 1;
+}
+
+.gesture-debug-panel__gesture b {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.gesture-debug-panel__gesture img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.gesture-debug-panel__gesture small {
+  margin-top: 3px;
+  color: #9a858e;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+@media (max-width: 760px) {
+  .gesture-debug-panel {
+    top: auto;
+    bottom: 54px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}

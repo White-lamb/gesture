@@ -1,0 +1,181 @@
+{
+  "asset": {
+    "generator": "KayKit Forest Nature Pack 1.0 / winterize-forest.py",
+    "version": "2.0",
+    "copyright": "Kay Lousberg (CC0 1.0)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Bush_3_A_Color1"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Winter palette",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.86
+      }
+    },
+    {
+      "name": "Snow cap",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7605245046752924,
+          0.8796223968878317,
+          0.9559733532492861,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Bush_3_A_Color1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 2,
+            "COLOR_0": 4
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6
+          },
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 125,
+      "max": [
+        0.5165290832519531,
+        0.459860622882843,
+        0.5165291428565979
+      ],
+      "min": [
+        -0.5165291428565979,
+        -0.025402218103408813,
+        -0.5165290832519531
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 125,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 125,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 624,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 125,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 432,
+      "type": "VEC3",
+      "min": [
+        -0.4971717894077301,
+        0.20946075022220612,
+        -0.49730345606803894
+      ],
+      "max": [
+        0.4970102608203888,
+        0.4783006012439728,
+        0.4972954988479614
+      ]
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 432,
+      "type": "VEC3"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 1500,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1000,
+      "byteOffset": 1500,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1500,
+      "byteOffset": 2500,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1248,
+      "byteOffset": 4000,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5248,
+      "byteLength": 1500,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6748,
+      "byteLength": 5184,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11932,
+      "byteLength": 5184,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Bush_3_A.bin",
+      "byteLength": 17116
+    }
+  ]
+}

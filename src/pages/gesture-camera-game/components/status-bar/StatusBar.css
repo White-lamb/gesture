@@ -1,0 +1,30 @@
+.phase-status {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  border-top: 3px solid #fffdf8;
+  padding: 10px 20px;
+  background: #fffaf0;
+  color: #856f79;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.phase-status span {
+  white-space: nowrap;
+}
+
+.phase-status b {
+  color: #4b9d80;
+}
+
+@media (max-width: 680px) {
+  .phase-status {
+    min-height: 68px;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,106 @@
+.camera-controls {
+  position: absolute;
+  z-index: 3;
+  top: max(16px, var(--safe-top));
+  right: max(16px, var(--safe-right));
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 3px solid #fffdf8;
+  border-radius: 16px;
+  padding: 9px;
+  background: #fffaf0;
+  color: #5f4c5d;
+  box-shadow: 0 5px 0 rgba(143, 106, 93, 0.22), 0 12px 30px rgba(114, 76, 70, 0.12);
+}
+
+.camera-controls__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.camera-controls__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b7a8a6;
+}
+
+.camera-controls__dot--starting {
+  background: #ffd166;
+}
+
+.camera-controls__dot--running {
+  background: #69cfaa;
+}
+
+.camera-controls__dot--error {
+  background: #ff866f;
+}
+
+.camera-controls__spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(117, 207, 174, 0.24);
+  border-top-color: #ff866f;
+  border-radius: 50%;
+  animation: camera-loading-spin 760ms linear infinite;
+}
+
+.camera-controls__error {
+  max-width: 260px;
+  color: #d85f57;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@keyframes camera-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.camera-controls__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #756277;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.camera-controls button {
+  min-height: 34px;
+  border: 3px solid #fffdf8;
+  border-radius: 11px;
+  padding: 0 12px;
+  background: #ff866f;
+  color: #fffdf8;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #d85f57;
+}
+
+.camera-controls button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+@media (max-width: 760px) {
+  .camera-controls {
+    left: calc(max(12px, var(--safe-left)) + 55px);
+    right: max(12px, var(--safe-right));
+    top: max(12px, var(--safe-top));
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+    justify-content: center;
+  }
+  .camera-controls__error { order: 1; }
+  .camera-controls__status { font-size: 11px; }
+  .camera-controls button { padding-inline: 6px; }
+}
